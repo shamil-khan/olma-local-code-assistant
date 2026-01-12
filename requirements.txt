@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+ollama
+llama-index
+llama-index-ollama
+pdfplumber
+epubreader
+sentence-transformers
